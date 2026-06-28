@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memoria Activa - UNAHUR 2026</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Memoria Activa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#timeline">Línea de Tiempo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#generador">Tarjeta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#adhesion">Adhesión</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero text-center d-flex align-items-center py-5">
+        <div class="container py-4">
+            <h1 class="display-3 fw-bold mb-3">50 años. Memoria, Verdad y Justicia.</h1>
+            <p class="lead mb-4">Iniciativa de la UNAHUR a 50 años del golpe cívico-militar.</p>
+            <div class="badge bg-dark fs-5 p-3 shadow border border-light" id="contador-anios">Calculando años...</div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="timeline" class="mb-5 px-3">
+            <h2 class="text-center fw-bold mb-5">Línea de Tiempo</h2>
+            <div class="mx-auto" style="max-width: 800px;">
+                <div class="timeline-item mb-4">
+                    <h4 class="fw-bold">24 de Marzo de 1976</h4>
+                    <p class="text-muted">Golpe de Estado cívico-militar en la Argentina. Inicio de la dictadura.</p>
+                </div>
+                <div class="timeline-item mb-4">
+                    <h4 class="fw-bold">1985</h4>
+                    <p class="text-muted">Juicio a las Juntas Militares. Histórico alegato de la fiscalía: "Nunca Más".</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="testimonios" class="mb-5 bg-testimonios-custom">
+            <h2 class="text-center fw-bold mb-3 text-white">Archivo de Testimonios</h2>
+            <p class="text-center text-light opacity-75 mb-4">Utilizá el buscador para filtrar testimonios en tiempo real por palabras clave.</p>
+            
+            <div class="mb-4 mx-auto" style="max-width: 500px;">
+                <input type="text" id="buscador" class="form-control p-3 shadow-sm bg-light text-dark" placeholder="🔍 Buscar testimonios en tiempo real...">
+            </div>
+
+            <div class="row g-4" id="contenedor-testimonios">
+                <div class="col-12 col-md-6 tarjeta-testimonio">
+                    <div class="card h-100 p-4 shadow-sm border-0 bg-white text-dark">
+                        <blockquote class="blockquote mb-0">
+                            <p class="fs-6">"La memoria es el único camino para construir un futuro libre y soberano en la universidad."</p>
+                            <footer class="blockquote-footer mt-2 text-muted">Estudiante de la UNAHUR</footer>
+                        </blockquote>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 tarjeta-testimonio">
+                    <div class="card h-100 p-4 shadow-sm border-0 bg-white text-dark">
+                        <blockquote class="blockquote mb-0">
+                            <p class="fs-6">"Garantizar el Nunca Más es una tarea diaria e indispensable de toda la comunidad informática."</p>
+                            <footer class="blockquote-footer mt-2 text-muted">Graduado Universitario</footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="generador" class="mb-5 bg-generador-custom">
+            <h2 class="text-center fw-bold mb-3">Generador de Tarjeta Conmemorativa</h2>
+            <p class="text-center text-muted mb-5">Ingresá tus datos para renderizar dinámicamente tu tarjeta de compromiso público.</p>
+            
+            <div class="row g-4 justify-content-center align-items-center">
+                <div class="col-12 col-md-5">
+                    <div class="mb-3">
+                        <label for="input-nombre-tarjeta" class="form-label fw-bold">Tu Nombre / Organización:</label>
+                        <input type="text" id="input-nombre-tarjeta" class="form-control p-2 border-secondary-subtle" placeholder="Ej: Matías Benítez">
+                    </div>
+                    <div class="mb-4">
+                        <label for="input-mensaje-tarjeta" class="form-label fw-bold">Tu Mensaje o Compromiso:</label>
+                        <textarea id="input-mensaje-tarjeta" class="form-control p-2 border-secondary-subtle" rows="3" placeholder="Ej: Mi compromiso con la verdad sigue firme..."></textarea>
+                    </div>
+                    <button id="btn-generar" class="btn btn-dark w-100 py-2 fw-bold shadow-sm">Aplicar Tarjeta</button>
+                </div>
+                
+                <div class="col-12 col-md-5 d-flex justify-content-center">
+                    <div class="tarjeta-memoria shadow-lg w-100">
+                        <div class="tarjeta-fecha" id="output-fecha">MEMORIA ACTIVA</div>
+                        <div class="tarjeta-mensaje" id="output-mensaje">"Escribí tu mensaje a la izquierda para renderizar tu tarjeta..."</div>
+                        <div class="tarjeta-firma" id="output-autor">- Firma Digital</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="adhesion" class="mb-5 mx-auto bg-adhesion-custom" style="max-width: 600px;">
+            <div class="px-2">
+                <h2 class="text-center fw-bold mb-3">Formulario de Adhesión</h2>
+                <p class="text-center text-muted mb-4">Sumá tu firma en apoyo a la iniciativa institucional.</p>
+                
+                <div id="alerta-formulario" class="text-center mb-3 fs-5"></div>
+
+                <form id="form-adhesion" novalidate>
+                    <div class="mb-3">
+                        <label for="nombre-completo" class="form-label fw-bold">Nombre y Apellido:</label>
+                        <input type="text" id="nombre-completo" class="form-control p-2 border-0 shadow-sm" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="correo-adhesion" class="form-label fw-bold">Correo electrónico:</label>
+                        <input type="email" id="correo-adhesion" class="form-control p-2 border-0 shadow-sm" required>
+                    </div>
+                    <button type="submit" class="btn btn-dark w-100 py-2 fw-bold shadow-sm">Firmar Adhesión</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-1 fs-4 fw-bold text-uppercase tracking-wider">¡Nunca Más!</p>
+        <p class="mb-0 text-muted small">© 2026 Lenguajes Informáticos 1 — UNAHUR | Producción de la Cátedra</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

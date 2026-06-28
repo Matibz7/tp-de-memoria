@@ -1,0 +1,103 @@
+
+body { 
+    font-family: 'Lato', sans-serif; 
+    background-color: #f4f6f8; /* Gris ultra suave de base para todo el sitio */
+    color: #212529; 
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+
+.hero {
+    background: linear-gradient(135deg, #1A2B4A, #6CACE4);
+    color: white;
+}
+
+
+.bg-testimonios-custom {
+    background-color: #1A2B4A !important;
+    color: #ffffff !important;
+    padding: 4rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.bg-generador-custom {
+    background-color: #fbf9f5 !important;
+    color: #212529 !important;
+    padding: 4rem 2rem;
+    border-radius: 12px;
+    border: 1px solid #e9e5db;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01);
+}
+.bg-adhesion-custom {
+    background-color: #f0f5f1 !important; 
+    color: #1A2B4A !important;
+    padding: 4rem 2rem;
+    border-radius: 12px;
+    border: 1px solid #e2ebe4; /* Borde sutil a tono */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01);
+}
+.tarjeta-memoria {
+    font-family: 'Playfair Display', serif;
+    background: #1A2B4A;
+    color: white;
+    padding: 2rem;
+    border: 3px solid #6CACE4;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.tarjeta-fecha { 
+    color: #6CACE4; 
+    font-size: 0.9rem; 
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.tarjeta-mensaje { 
+    font-size: 1.3rem; 
+    font-style: italic; 
+    margin: 1rem 0; 
+}
+
+.tarjeta-firma { 
+    color: #6CACE4; 
+    font-size: 0.85rem; 
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+.error { 
+    color: #B71C1C; 
+    font-weight: 600; 
+}
+
+.exito { 
+    color: #1A6B2A; 
+    font-weight: 600; 
+}
+
+
+.timeline-item { 
+    border-left: 3px solid #6c757d; 
+    padding-left: 20px; 
+    position: relative; 
+}
+
+.timeline-item::before { 
+    content: ''; 
+    position: absolute; 
+    width: 15px; 
+    height: 15px; 
+    background: #1A2B4A; 
+    border-radius: 50%; 
+    left: -9px; 
+    top: 5px; 
+}
